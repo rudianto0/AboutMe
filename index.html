@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rian Rudianto — Profile</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Decorative floating shapes -->
+  <div class="deco deco-1"></div>
+  <div class="deco deco-2"></div>
+  <div class="deco deco-3"></div>
+  <div class="deco deco-4"></div>
+  <div class="deco deco-5"></div>
+
+  <!-- Language Toggle -->
+  <button class="lang-toggle" id="langToggle" aria-label="Toggle Language">
+    <span class="flag" id="flagIcon">🇮🇩</span>
+    <span class="lang-label" id="langLabel">ID</span>
+  </button>
+
+  <!-- Slide Indicators -->
+  <div class="indicators" id="indicators"></div>
+
+  <!-- ======== SLIDES ======== -->
+  <div class="slider-wrapper">
+    <div class="slides-container" id="slidesContainer">
+
+      <!-- Slide 1: Hero -->
+      <section class="slide slide-hero" data-index="0">
+        <div class="slide-content hero-content">
+          <div class="profile-photo-wrapper">
+            <img src="img/me.png" alt="Rian Rudianto" class="profile-photo" />
+          </div>
+          <h1 class="hero-name">Rian Rudianto</h1>
+          <p class="hero-title">Fullstack Developer</p>
+          <p class="hero-bio" data-i18n="heroBio">Seorang Fullstack Developer dengan pengalaman lebih dari 3 tahun di dunia IT. Dikenal sebagai pribadi yang kadang ceria, kadang pendiam — tergantung seberapa dekat Anda mengenal saya. Saya menikmati problem solving dan perancangan sistem, serta selalu mengutamakan kualitas dan clean code dalam setiap pekerjaan. Di luar coding, saya menghabiskan waktu dengan bermain game online, menonton anime, dan bermain badminton. Saat ini saya mulai tertarik mempelajari bidang manajemen IT sebagai langkah pengembangan karir selanjutnya.</p>
+        </div>
+      </section>
+
+      <!-- Slide 2: About Me -->
+      <section class="slide slide-about" data-index="1">
+        <div class="slide-content">
+          <h2 class="slide-heading" data-i18n="aboutTitle">Tentang Saya</h2>
+          <div class="info-grid">
+            <div class="info-card">
+              <span class="info-icon">📅</span>
+              <span class="info-label" data-i18n="dobLabel">Tanggal Lahir</span>
+              <span class="info-value" data-i18n="dobValue">28 Februari 2000</span>
+            </div>
+            <div class="info-card">
+              <span class="info-icon">🎂</span>
+              <span class="info-label" data-i18n="ageLabel">Usia</span>
+              <span class="info-value" id="ageValue">26 <span data-i18n="ageUnit">Tahun</span></span>
+            </div>
+            <div class="info-card">
+              <span class="info-icon">👤</span>
+              <span class="info-label" data-i18n="genderLabel">Jenis Kelamin</span>
+              <span class="info-value" data-i18n="genderValue">Laki-laki</span>
+            </div>
+            <div class="info-card">
+              <span class="info-icon">📍</span>
+              <span class="info-label" data-i18n="locationLabel">Domisili</span>
+              <span class="info-value">Cikarang Selatan</span>
+            </div>
+            <div class="info-card">
+              <span class="info-icon">🏸</span>
+              <span class="info-label" data-i18n="hobbyLabel">Hobi</span>
+              <span class="info-value">Badminton</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 3: Education & Skills -->
+      <section class="slide slide-edu" data-index="2">
+        <div class="slide-content">
+          <h2 class="slide-heading" data-i18n="eduTitle">Pendidikan &amp; Keahlian</h2>
+          <div class="edu-skills-wrapper">
+            <div class="edu-block">
+              <div class="section-icon">🎓</div>
+              <h3 data-i18n="eduSubtitle">Pendidikan</h3>
+              <div class="edu-item">
+                <span class="edu-degree">S1 — <span data-i18n="eduMajor">Teknik Informatika</span></span>
+              </div>
+            </div>
+            <div class="skills-block">
+              <div class="section-icon">💻</div>
+              <h3 data-i18n="skillsSubtitle">Keahlian</h3>
+              <div class="skill-tags">
+                <span class="skill-tag">Web Development</span>
+                <span class="skill-tag">.NET</span>
+                <span class="skill-tag">Fullstack</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 4: Contact & Social -->
+      <section class="slide slide-contact" data-index="3">
+        <div class="slide-content">
+          <h2 class="slide-heading" data-i18n="contactTitle">Kontak &amp; Sosial Media</h2>
+          <div class="contact-grid">
+            <a href="mailto:rian.rudianto@outlook.com" class="contact-card">
+              <span class="contact-icon">✉️</span>
+              <span class="contact-label">Email</span>
+              <span class="contact-value">rian.rudianto@outlook.com</span>
+            </a>
+            <a href="https://wa.me/6282197329908" class="contact-card" target="_blank" rel="noopener noreferrer">
+              <span class="contact-icon">📱</span>
+              <span class="contact-label">WhatsApp</span>
+              <span class="contact-value">+62 821-9732-9908</span>
+            </a>
+            <a href="https://instagram.com/rian_rudianto" class="contact-card" target="_blank" rel="noopener noreferrer">
+              <span class="contact-icon">📸</span>
+              <span class="contact-label">Instagram</span>
+              <span class="contact-value">@rian_rudianto</span>
+            </a>
+            <a href="https://linkedin.com/in/rian-rudianto" class="contact-card" target="_blank" rel="noopener noreferrer">
+              <span class="contact-icon">💼</span>
+              <span class="contact-label">LinkedIn</span>
+              <span class="contact-value">rian-rudianto</span>
+            </a>
+            <a href="https://github.com/rudianto0" class="contact-card" target="_blank" rel="noopener noreferrer">
+              <span class="contact-icon">🐙</span>
+              <span class="contact-label">GitHub</span>
+              <span class="contact-value">rudianto0</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slide 5: Quote -->
+      <section class="slide slide-quote" data-index="4">
+        <div class="slide-content quote-content">
+          <div class="quote-mark">&ldquo;</div>
+          <blockquote class="quote-text" data-i18n="quoteText">Hal kecil yang dilakukan secara konsisten akan menghasilkan perubahan besar.</blockquote>
+          <div class="quote-mark quote-mark-end">&rdquo;</div>
+          <p class="quote-author">— Rian Rudianto</p>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <!-- Navigation Buttons -->
+  <div class="nav-buttons">
+    <button class="nav-btn btn-prev" id="btnPrev" disabled>
+      <span class="btn-arrow">&#8592;</span>
+      <span data-i18n="prevBtn">Sebelumnya</span>
+    </button>
+    <button class="nav-btn btn-next" id="btnNext">
+      <span data-i18n="nextBtn">Selanjutnya</span>
+      <span class="btn-arrow">&#8594;</span>
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
