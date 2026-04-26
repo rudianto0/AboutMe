@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  const PASSWORD = 'RudiInformation';
+  const PASSWORD = 'AkuRian';
 
   // Update this number if needed (format: countrycode + number, no + sign)
   const WHATSAPP_NUMBER = '6282197329908';
@@ -28,8 +28,8 @@
     const lang = window.AppI18n?.getLang ? window.AppI18n.getLang() : 'id';
     const text =
       lang === 'en'
-        ? "Hi Rudi, I'd like to request the password to view your personal information on your landing page. Thank you!"
-        : 'Halo Rudi, saya ingin meminta password untuk melihat informasi personal di landing page kamu. Terima kasih!';
+        ? "Hi Rian, I'd like to request the password to view your personal information on your landing page. Thank you!"
+        : 'Halo Rian, saya ingin meminta password untuk melihat informasi personal di landing page kamu. Terima kasih!';
     const encoded = encodeURIComponent(text);
     return `https://wa.me/${WHATSAPP_NUMBER}?text=${encoded}`;
   }
