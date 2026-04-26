@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About Me — Pilih Mode</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/base.css" />
+  <link rel="stylesheet" href="../assets/css/home.css" />
+</head>
+<body>
+  <div class="deco deco-1"></div>
+  <div class="deco deco-2"></div>
+  <div class="deco deco-3"></div>
+  <div class="deco deco-4"></div>
+  <div class="deco deco-5"></div>
+
+  <main class="page">
+    <div class="container">
+      <header class="header">
+        <div class="brand">
+          <div class="brand-title">Rian Rudianto</div>
+          <div class="brand-subtitle">Pilih cara mengenal saya</div>
+        </div>
+        <nav class="nav">
+          <a class="btn" href="./professional.html">Mode Profesional</a>
+          <a class="btn" href="./personal.html">Mode Personal</a>
+        </nav>
+      </header>
+
+      <section class="card">
+        <h1 class="h1">About Me</h1>
+        <p class="p">Silakan pilih salah satu opsi di bawah ini. Informasi personal dilindungi dengan password dan password harus diminta dulu via WhatsApp.</p>
+      </section>
+
+      <section class="choices grid">
+        <article class="card choice">
+          <div class="badge">💼 <span>Mengenal saya secara profesional</span></div>
+          <p class="desc">Profil kerja, ringkasan pengalaman, skill, serta kontak profesional.</p>
+          <div class="actions">
+            <button class="btn btn-primary" id="goProfessional" type="button">Buka Profesional</button>
+          </div>
+        </article>
+
+        <article class="card choice">
+          <div class="badge">🔒 <span>Mengenal saya secara personal</span></div>
+          <p class="desc">Informasi personal hanya bisa dibuka setelah memasukkan password yang Anda minta dulu ke saya via WhatsApp.</p>
+          <div class="actions">
+            <button class="btn btn-primary" id="goPersonal" type="button">Buka Personal</button>
+          </div>
+        </article>
+      </section>
+
+      <footer class="small" style="margin-top: 18px; opacity: 0.82;">
+        © <span id="year"></span> Rian Rudianto
+      </footer>
+    </div>
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = String(new Date().getFullYear());
+  </script>
+  <script src="../assets/js/home.js"></script>
+</body>
+</html>
