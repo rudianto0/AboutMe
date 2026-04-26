@@ -21,27 +21,31 @@
     <div class="container">
       <header class="header">
         <div class="brand">
-          <div class="brand-title">Mode Personal</div>
-          <div class="brand-subtitle">Informasi personal dilindungi password</div>
+          <div class="brand-title" data-i18n="personal.brandTitle">Mode Personal</div>
+          <div class="brand-subtitle" data-i18n="personal.brandSubtitle">Informasi personal dilindungi password</div>
         </div>
         <nav class="nav">
-          <a class="btn" href="./home.html">← Kembali</a>
-          <a class="btn" href="./professional.html">Ke Mode Profesional</a>
+          <a class="btn" href="./home.html" data-i18n="nav.back">← Kembali</a>
+          <a class="btn" href="./professional.html" data-i18n="nav.toProfessional">Ke Mode Profesional</a>
+          <button class="lang-toggle" id="langToggle" type="button" aria-label="Toggle language">
+            <span class="flag" id="flagIcon">🇮🇩</span>
+            <span id="langLabel">ID</span>
+          </button>
         </nav>
       </header>
 
       <section class="grid">
         <article class="card gate" id="passwordGate">
-          <h1 class="h1" style="margin-top: 0;">Masukkan Password</h1>
-          <p class="p">Password tidak dibagikan di halaman ini. Silakan minta password dulu ke saya via WhatsApp.</p>
+          <h1 class="h1" style="margin-top: 0;" data-i18n="personal.gateTitle">Masukkan Password</h1>
+          <p class="p" data-i18n="personal.gateLead">Password tidak dibagikan di halaman ini. Silakan minta password dulu ke saya via WhatsApp.</p>
 
           <div style="margin-top: 14px; display: grid; grid-template-columns: 1fr auto; gap: 10px;">
-            <input class="input" id="personalPassword" type="password" placeholder="Masukkan password…" autocomplete="off" />
-            <button class="btn btn-primary" id="submitPassword" type="button">Buka</button>
+            <input class="input" id="personalPassword" type="password" placeholder="Masukkan password…" autocomplete="off" data-i18n-placeholder="personal.passwordPlaceholder" />
+            <button class="btn btn-primary" id="submitPassword" type="button" data-i18n="personal.unlockBtn">Buka</button>
           </div>
 
           <div style="margin-top: 10px; display: flex; gap: 10px; flex-wrap: wrap;">
-            <button class="btn" id="requestPassword" type="button">Minta Password via WhatsApp</button>
+            <button class="btn" id="requestPassword" type="button" data-i18n="personal.requestBtn">Minta Password via WhatsApp</button>
           </div>
 
           <div class="notice hidden" id="passwordNotice" aria-live="polite"></div>
@@ -53,71 +57,71 @@
               <img src="../img/me.png" alt="Rian Rudianto" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; object-position: top; border: 4px solid rgba(255,255,255,0.35);" />
               <div>
                 <h2 class="h2" style="margin: 0;">Rian Rudianto</h2>
-                <p class="p" style="margin-top: 6px;">Saya cenderung pendiam, pemalu, dan cukup introvert—terutama untuk urusan yang sifatnya personal. Dalam keseharian, saya jarang keluar rumah kalau memang tidak ada kebutuhan.</p>
+                <p class="p" style="margin-top: 6px;" data-i18n="personal.intro">Saya cenderung pendiam, pemalu, dan cukup introvert—terutama untuk urusan yang sifatnya personal. Dalam keseharian, saya jarang keluar rumah kalau memang tidak ada kebutuhan.</p>
               </div>
             </div>
           </article>
 
           <div class="grid personal-grid" style="grid-column: span 12;">
             <article class="card" style="grid-column: span 12;">
-              <h2 class="h2">Tentang Saya (Versi Personal)</h2>
-              <p class="p">Dalam pertemanan, saya sangat menghargai kejujuran dan keterbukaan. Kalau sudah dekat, saya sering menjadi tempat bercerita untuk hal-hal yang serius. Namun, ada satu hal yang sulit saya toleransi: ketika kepercayaan sudah hilang, saya tidak mudah untuk percaya kembali.</p>
+              <h2 class="h2" data-i18n="personal.aboutTitle">Tentang Saya (Versi Personal)</h2>
+              <p class="p" data-i18n="personal.aboutText">Dalam pertemanan, saya sangat menghargai kejujuran dan keterbukaan. Kalau sudah dekat, saya sering menjadi tempat bercerita untuk hal-hal yang serius. Namun, ada satu hal yang sulit saya toleransi: ketika kepercayaan sudah hilang, saya tidak mudah untuk percaya kembali.</p>
             </article>
 
             <article class="card">
-              <h2 class="h2">Gaya Komunikasi</h2>
-              <p class="p">Saya lebih nyaman berbicara langsung dan berhadapan dibanding lewat telepon atau chat. Saya juga tipe yang to the point dan tidak suka bertele-tele.</p>
-              <p class="small" style="margin-top: 10px; opacity: 0.86;">Kekurangannya: saya bisa terlihat kaku, boring, dan kurang bisa basa-basi. Tapi ketika pembicaraan mengarah ke hal yang serius, saya biasanya bisa menunjukkan sisi terbaik saya.</p>
+              <h2 class="h2" data-i18n="personal.commTitle">Gaya Komunikasi</h2>
+              <p class="p" data-i18n="personal.commText">Saya lebih nyaman berbicara langsung dan berhadapan dibanding lewat telepon atau chat. Saya juga tipe yang to the point dan tidak suka bertele-tele.</p>
+              <p class="small" style="margin-top: 10px; opacity: 0.86;" data-i18n="personal.commNote">Kekurangannya: saya bisa terlihat kaku, boring, dan kurang bisa basa-basi. Tapi ketika pembicaraan mengarah ke hal yang serius, saya biasanya bisa menunjukkan sisi terbaik saya.</p>
             </article>
 
             <article class="card">
-              <h2 class="h2">Tujuan Pendidikan</h2>
-              <p class="p">Target dekat saya adalah melanjutkan pendidikan S2. Dalam jangka panjang, saya ingin melanjutkan sampai PhD.</p>
+              <h2 class="h2" data-i18n="personal.eduGoalTitle">Tujuan Pendidikan</h2>
+              <p class="p" data-i18n="personal.eduGoalText">Target dekat saya adalah melanjutkan pendidikan S2. Dalam jangka panjang, saya ingin melanjutkan sampai PhD.</p>
             </article>
 
             <article class="card">
-              <h2 class="h2">Tujuan Karir</h2>
-              <p class="p">Dalam jangka menengah, saya menargetkan bisa masuk jajaran manajemen di awal usia 30-an. Untuk jangka panjang, saya ingin bertumbuh sampai level VP, bahkan C-level.</p>
+              <h2 class="h2" data-i18n="personal.careerGoalTitle">Tujuan Karir</h2>
+              <p class="p" data-i18n="personal.careerGoalText">Dalam jangka menengah, saya menargetkan bisa masuk jajaran manajemen di awal usia 30-an. Untuk jangka panjang, saya ingin bertumbuh sampai level VP, bahkan C-level.</p>
             </article>
 
             <article class="card" style="grid-column: span 12;">
-              <h2 class="h2">Sosial Media</h2>
+              <h2 class="h2" data-i18n="personal.socialTitle">Sosial Media</h2>
               <div class="social-grid" style="margin-top: 10px;">
-                <a class="social-link" href="https://wa.me/6282197329908" target="_blank" rel="noopener noreferrer">📱 WhatsApp</a>
-                <a class="social-link" href="https://instagram.com/rian_rudianto" target="_blank" rel="noopener noreferrer">📸 Instagram</a>
-                <a class="social-link" href="https://linkedin.com/in/rian-rudianto" target="_blank" rel="noopener noreferrer">💼 LinkedIn</a>
-                <a class="social-link" href="https://github.com/rudianto0" target="_blank" rel="noopener noreferrer">🐙 GitHub</a>
+                <a class="social-link" href="https://wa.me/6282197329908" target="_blank" rel="noopener noreferrer" data-i18n="personal.socialWa">📱 WhatsApp</a>
+                <a class="social-link" href="https://instagram.com/rian_rudianto" target="_blank" rel="noopener noreferrer" data-i18n="personal.socialIg">📸 Instagram</a>
+                <a class="social-link" href="https://linkedin.com/in/rian-rudianto" target="_blank" rel="noopener noreferrer" data-i18n="personal.socialLi">💼 LinkedIn</a>
+                <a class="social-link" href="https://github.com/rudianto0" target="_blank" rel="noopener noreferrer" data-i18n="personal.socialGh">🐙 GitHub</a>
               </div>
             </article>
 
             <article class="card">
-              <h2 class="h2">Tanggal Lahir</h2>
+              <h2 class="h2" data-i18n="personal.dobTitle">Tanggal Lahir</h2>
               <p class="p">28 Februari 2000</p>
             </article>
 
             <article class="card">
-              <h2 class="h2">Usia</h2>
-              <p class="p"><span id="ageValue">—</span> tahun</p>
+              <h2 class="h2" data-i18n="personal.ageTitle">Usia</h2>
+              <p class="p"><span id="ageValue">—</span> <span data-i18n="personal.ageUnit">tahun</span></p>
             </article>
 
             <article class="card">
-              <h2 class="h2">Jenis Kelamin</h2>
+              <h2 class="h2" data-i18n="personal.genderTitle">Jenis Kelamin</h2>
               <p class="p">Laki-laki</p>
             </article>
 
             <article class="card">
-              <h2 class="h2">Domisili</h2>
+              <h2 class="h2" data-i18n="personal.locationTitle">Domisili</h2>
               <p class="p">Cikarang Selatan</p>
             </article>
 
             <article class="card">
-              <h2 class="h2">Hobi</h2>
+              <h2 class="h2" data-i18n="personal.hobbyTitle">Hobi</h2>
               <p class="p">Badminton</p>
             </article>
 
             <article class="card">
-              <h2 class="h2">Quote</h2>
-              <p class="p">“Hal kecil yang dilakukan secara konsisten akan menghasilkan perubahan besar.”</p>
+              <h2 class="h2" data-i18n="personal.quoteTitle">Quote</h2>
+              <p class="p" data-i18n="personal.quoteText">“Hal kecil yang dilakukan secara konsisten akan menghasilkan perubahan besar.”</p>
             </article>
           </div>
         </section>
@@ -136,6 +140,7 @@
       if (ageEl) ageEl.textContent = String(age);
     })();
   </script>
+  <script src="../assets/js/i18n.js"></script>
   <script src="../assets/js/personal.js"></script>
 </body>
 </html>

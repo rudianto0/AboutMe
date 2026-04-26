@@ -20,9 +20,16 @@
     notice.classList.add(type);
   }
 
+  function t(key) {
+    return window.AppI18n?.t ? window.AppI18n.t(key) : key;
+  }
+
   function buildWhatsAppLink() {
+    const lang = window.AppI18n?.getLang ? window.AppI18n.getLang() : 'id';
     const text =
-      'Halo Rudi, saya ingin meminta password untuk melihat informasi personal di landing page kamu. Terima kasih!';
+      lang === 'en'
+        ? "Hi Rudi, I'd like to request the password to view your personal information on your landing page. Thank you!"
+        : 'Halo Rudi, saya ingin meminta password untuk melihat informasi personal di landing page kamu. Terima kasih!';
     const encoded = encodeURIComponent(text);
     return `https://wa.me/${WHATSAPP_NUMBER}?text=${encoded}`;
   }
@@ -31,16 +38,16 @@
     const value = (input?.value ?? '').trim();
 
     if (!value) {
-      setNotice('Password masih kosong. Silakan isi dulu.', 'error');
+      setNotice(t('personal.notice.empty'), 'error');
       return;
     }
 
     if (value !== PASSWORD) {
-      setNotice('Password salah. Silakan minta password via WhatsApp.', 'error');
+      setNotice(t('personal.notice.wrong'), 'error');
       return;
     }
 
-    setNotice('Password benar. Informasi personal dibuka.', 'success');
+    setNotice(t('personal.notice.correct'), 'success');
     gate?.classList.add('hidden');
     content?.classList.remove('hidden');
   }
