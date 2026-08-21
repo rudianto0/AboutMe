@@ -60,7 +60,7 @@
       'pro.growth2': 'System design & architecture',
       'pro.growth3': 'Best practices & kualitas kode',
       'pro.contactTitle': 'Kontak & Sosial',
-      'pro.contactEmail': '✉️ Email — rian.rudianto@outlook.com',
+      'pro.contactEmail': '✉️ Email — rianrudianto44@gmail.com',
       'pro.contactWa': '📱 WhatsApp — +62 821-9732-9908',
       'pro.contactLi': '💼 LinkedIn — rian-rudianto',
       'pro.contactGh': '🐙 GitHub — rudianto0',
