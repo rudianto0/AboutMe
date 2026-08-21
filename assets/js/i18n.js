@@ -5,39 +5,27 @@
 
   const translations = {
     id: {
-      // Common
-      'nav.back': '← Kembali',
-      'nav.toProfessional': 'Ke Mode Profesional',
-      'nav.toPersonal': 'Ke Mode Personal',
+      // Navigation
+      'nav.about': 'Tentang',
+      'nav.experience': 'Pengalaman',
+      'nav.projects': 'Project',
+      'nav.contact': 'Kontak',
       'toggle.lang': 'Ganti Bahasa',
 
-      // Home
-      'home.brandTitle': 'Rian Rudianto',
-      'home.brandSubtitle': 'Pilih cara mengenal saya',
-      'home.navProfessional': 'Mode Profesional',
-      'home.navPersonal': 'Mode Personal',
-      'home.title': 'About Me',
-      'home.lead':
-        'Silakan pilih salah satu opsi di bawah ini. Informasi personal dilindungi dengan password dan password harus diminta dulu via WhatsApp.',
-      'home.choiceProfessionalTitle': 'Mengenal saya secara profesional',
-      'home.choiceProfessionalDesc': 'Profil kerja, ringkasan pengalaman, skill, serta kontak profesional.',
-      'home.choiceProfessionalBtn': 'Buka Profesional',
-      'home.choicePersonalTitle': 'Mengenal saya secara personal',
-      'home.choicePersonalDesc':
-        'Informasi personal hanya bisa dibuka setelah memasukkan password yang Anda minta dulu ke saya via WhatsApp.',
-      'home.choicePersonalBtn': 'Buka Personal',
-      'home.footer': '© {year} Rian Rudianto',
-
-      // Professional
-      'pro.brandTitle': 'Mode Profesional',
-      'pro.brandSubtitle': 'Ringkasan profil & kontak profesional',
-      'pro.role': 'Fullstack Developer (Backend Focus)',
+      // Hero
+      'pro.brandSubtitle': 'Fullstack Developer',
+      'pro.eyebrow': 'Fullstack Developer — Backend Focus',
       'pro.heroBio':
         'Fullstack Developer dengan pengalaman lebih dari 3 tahun, dengan fokus utama di backend. Terbiasa membangun API yang rapi, stabil, dan mudah dipelihara, serta mengutamakan kualitas dan clean code.',
+      'pro.ctaContact': 'Hubungi Saya',
+      'pro.ctaWa': 'WhatsApp',
+      'pro.ctaGh': 'GitHub',
+
+      // Sections
       'pro.summaryTitle': 'Ringkasan Profesional',
       'pro.summaryText':
         'Saya berpengalaman mengembangkan aplikasi pada domain multifinance, asset management, dan maintenance management system. Selain development, saya juga terbiasa dengan deployment dan operasional aplikasi di lingkungan Windows Server, termasuk IIS.',
-      'pro.skillsTitle': 'Kemampuan (CV)',
+      'pro.skillsTitle': 'Kemampuan',
       'pro.skillsTechTitle': 'Technical Skills',
       'pro.skillsTech1': 'Backend: ASP.NET Core Web API (C#)',
       'pro.skillsTech2': 'Frontend: Angular',
@@ -76,83 +64,30 @@
       'pro.contactWa': '📱 WhatsApp — +62 821-9732-9908',
       'pro.contactLi': '💼 LinkedIn — rian-rudianto',
       'pro.contactGh': '🐙 GitHub — rudianto0',
-
-      // Personal
-      'personal.brandTitle': 'Mode Personal',
-      'personal.brandSubtitle': 'Informasi personal dilindungi password',
-      'personal.gateTitle': 'Masukkan Password',
-      'personal.gateLead':
-        'Password tidak dibagikan di halaman ini. Silakan minta password dulu ke saya via WhatsApp.',
-      'personal.passwordPlaceholder': 'Masukkan password…',
-      'personal.unlockBtn': 'Buka',
-      'personal.requestBtn': 'Minta Password via WhatsApp',
-      'personal.notice.empty': 'Password masih kosong. Silakan isi dulu.',
-      'personal.notice.wrong': 'Password salah. Silakan minta password via WhatsApp.',
-      'personal.notice.correct': 'Password benar. Informasi personal dibuka.',
-
-      'personal.intro':
-        'Saya cenderung pendiam, pemalu, dan cukup introvert—terutama untuk urusan yang sifatnya personal. Dalam keseharian, saya jarang keluar rumah kalau memang tidak ada kebutuhan.',
-      'personal.aboutTitle': 'Tentang Saya (Versi Personal)',
-      'personal.aboutText':
-        'Dalam pertemanan, saya sangat menghargai kejujuran dan keterbukaan. Kalau sudah dekat, saya sering menjadi tempat bercerita untuk hal-hal yang serius. Namun, ada satu hal yang sulit saya toleransi: ketika kepercayaan sudah hilang, saya tidak mudah untuk percaya kembali.',
-      'personal.commTitle': 'Gaya Komunikasi',
-      'personal.commText':
-        'Saya lebih nyaman berbicara langsung dan berhadapan dibanding lewat telepon atau chat. Saya juga tipe yang to the point dan tidak suka bertele-tele.',
-      'personal.commNote':
-        'Kekurangannya: saya bisa terlihat kaku, boring, dan kurang bisa basa-basi. Tapi ketika pembicaraan mengarah ke hal yang serius, saya biasanya bisa menunjukkan sisi terbaik saya.',
-      'personal.eduGoalTitle': 'Tujuan Pendidikan',
-      'personal.eduGoalText': 'Target dekat saya adalah melanjutkan pendidikan S2. Dalam jangka panjang, saya ingin melanjutkan sampai PhD.',
-      'personal.careerGoalTitle': 'Tujuan Karir',
-      'personal.careerGoalText':
-        'Dalam jangka menengah, saya menargetkan bisa masuk jajaran manajemen di awal usia 30-an. Untuk jangka panjang, saya ingin bertumbuh sampai level VP, bahkan C-level.',
-      'personal.socialTitle': 'Sosial Media',
-      'personal.socialWa': '📱 WhatsApp',
-      'personal.socialIg': '📸 Instagram',
-      'personal.socialLi': '💼 LinkedIn',
-      'personal.socialGh': '🐙 GitHub',
-      'personal.dobTitle': 'Tanggal Lahir',
-      'personal.ageTitle': 'Usia',
-      'personal.ageUnit': 'tahun',
-      'personal.genderTitle': 'Jenis Kelamin',
-      'personal.locationTitle': 'Domisili',
-      'personal.hobbyTitle': 'Hobi',
-      'personal.quoteTitle': 'Quote',
-      'personal.quoteText': '“Hal kecil yang dilakukan secara konsisten akan menghasilkan perubahan besar.”',
+      'pro.footer': '© {year} Rian Rudianto · RudiTech',
     },
     en: {
-      // Common
-      'nav.back': '← Back',
-      'nav.toProfessional': 'Go to Professional',
-      'nav.toPersonal': 'Go to Personal',
+      // Navigation
+      'nav.about': 'About',
+      'nav.experience': 'Experience',
+      'nav.projects': 'Projects',
+      'nav.contact': 'Contact',
       'toggle.lang': 'Switch Language',
 
-      // Home
-      'home.brandTitle': 'Rian Rudianto',
-      'home.brandSubtitle': 'Choose how to get to know me',
-      'home.navProfessional': 'Professional',
-      'home.navPersonal': 'Personal',
-      'home.title': 'About Me',
-      'home.lead':
-        'Please choose one option below. Personal information is protected by a password that you must request via WhatsApp first.',
-      'home.choiceProfessionalTitle': 'Get to know me professionally',
-      'home.choiceProfessionalDesc': 'Work profile, experience summary, skills, and professional contacts.',
-      'home.choiceProfessionalBtn': 'Open Professional',
-      'home.choicePersonalTitle': 'Get to know me personally',
-      'home.choicePersonalDesc':
-        'Personal information can only be opened after entering a password you request from me via WhatsApp.',
-      'home.choicePersonalBtn': 'Open Personal',
-      'home.footer': '© {year} Rian Rudianto',
-
-      // Professional
-      'pro.brandTitle': 'Professional Mode',
-      'pro.brandSubtitle': 'Profile summary & professional contacts',
-      'pro.role': 'Fullstack Developer (Backend Focus)',
+      // Hero
+      'pro.brandSubtitle': 'Fullstack Developer',
+      'pro.eyebrow': 'Fullstack Developer — Backend Focus',
       'pro.heroBio':
         'Fullstack Developer with 3+ years of experience, primarily focused on backend. Used to building clean, stable, and maintainable APIs while prioritizing quality and clean code.',
+      'pro.ctaContact': 'Contact Me',
+      'pro.ctaWa': 'WhatsApp',
+      'pro.ctaGh': 'GitHub',
+
+      // Sections
       'pro.summaryTitle': 'Professional Summary',
       'pro.summaryText':
         'I have experience building applications in the multifinance, asset management, and maintenance management system domains. Beyond development, I am comfortable with deploying and operating applications on Windows Server environments, including IIS.',
-      'pro.skillsTitle': 'Skills (CV)',
+      'pro.skillsTitle': 'Skills',
       'pro.skillsTechTitle': 'Technical Skills',
       'pro.skillsTech1': 'Backend: ASP.NET Core Web API (C#)',
       'pro.skillsTech2': 'Frontend: Angular',
@@ -191,48 +126,7 @@
       'pro.contactWa': '📱 WhatsApp — +62 821-9732-9908',
       'pro.contactLi': '💼 LinkedIn — rian-rudianto',
       'pro.contactGh': '🐙 GitHub — rudianto0',
-
-      // Personal
-      'personal.brandTitle': 'Personal Mode',
-      'personal.brandSubtitle': 'Personal info is password-protected',
-      'personal.gateTitle': 'Enter Password',
-      'personal.gateLead':
-        "The password is not shared on this page. Please request it from me via WhatsApp first.",
-      'personal.passwordPlaceholder': 'Enter password…',
-      'personal.unlockBtn': 'Unlock',
-      'personal.requestBtn': 'Request Password via WhatsApp',
-      'personal.notice.empty': 'Password is empty. Please enter it first.',
-      'personal.notice.wrong': 'Incorrect password. Please request it via WhatsApp.',
-      'personal.notice.correct': 'Correct password. Personal information unlocked.',
-
-      'personal.intro':
-        'I tend to be quiet, shy, and quite introverted—especially in personal matters. In daily life, I rarely go out unless I really need to.',
-      'personal.aboutTitle': 'About Me (Personal)',
-      'personal.aboutText':
-        'In friendships, I value honesty and openness. Once I am close to someone, I often become a place to share serious life stories. However, there is one thing I find hard to tolerate: once trust is broken, it is not easy for me to trust again.',
-      'personal.commTitle': 'Communication Style',
-      'personal.commText':
-        'I prefer talking face-to-face rather than through calls or chat. I also tend to be direct and avoid unnecessary small talk.',
-      'personal.commNote':
-        'My weakness in communication: I can come across as stiff, boring, and not great at small talk. But when the conversation is serious, I can show my strengths.',
-      'personal.eduGoalTitle': 'Education Goals',
-      'personal.eduGoalText': 'My near-term goal is to pursue a Master’s degree. In the long run, I aim to continue up to a PhD.',
-      'personal.careerGoalTitle': 'Career Goals',
-      'personal.careerGoalText':
-        'In the medium term, I aim to move into management in my early 30s. Long term, I want to grow to VP level, and even C-level.',
-      'personal.socialTitle': 'Social Media',
-      'personal.socialWa': '📱 WhatsApp',
-      'personal.socialIg': '📸 Instagram',
-      'personal.socialLi': '💼 LinkedIn',
-      'personal.socialGh': '🐙 GitHub',
-      'personal.dobTitle': 'Date of Birth',
-      'personal.ageTitle': 'Age',
-      'personal.ageUnit': 'years',
-      'personal.genderTitle': 'Gender',
-      'personal.locationTitle': 'Location',
-      'personal.hobbyTitle': 'Hobby',
-      'personal.quoteTitle': 'Quote',
-      'personal.quoteText': '“Small things done consistently will lead to great changes.”',
+      'pro.footer': '© {year} Rian Rudianto · RudiTech',
     },
   };
 

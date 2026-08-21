@@ -3,15 +3,160 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>About Me</title>
-  <meta http-equiv="refresh" content="0; url=pages/home.html" />
+  <title>Rian Rudianto — Fullstack Developer</title>
+  <meta name="description" content="Portofolio & profil profesional Rian Rudianto. Fullstack Developer dengan fokus backend — ASP.NET Core, Angular, PostgreSQL, SQL Server." />
+  <link rel="icon" type="image/png" href="img/RudiTech.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/main.css" />
 </head>
 <body>
-  <noscript>
-    <p>JavaScript nonaktif. Buka halaman ini: <a href="pages/home.html">pages/home.html</a></p>
-  </noscript>
-  <script>
-    window.location.replace('pages/home.html');
-  </script>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="glow glow-1" aria-hidden="true"></div>
+  <div class="glow glow-2" aria-hidden="true"></div>
+
+  <main class="page">
+    <div class="container">
+      <header class="header">
+        <a class="brand" href="#top">
+          <img class="brand-logo" src="img/RudiTech.png" alt="RudiTech" />
+          <span class="brand-text">
+            <span class="brand-title">Rian Rudianto</span>
+            <span class="brand-subtitle" data-i18n="pro.brandSubtitle">Fullstack Developer</span>
+          </span>
+        </a>
+        <nav class="nav">
+          <a class="nav-link" href="#about" data-i18n="nav.about">Tentang</a>
+          <a class="nav-link" href="#experience" data-i18n="nav.experience">Pengalaman</a>
+          <a class="nav-link" href="#projects" data-i18n="nav.projects">Project</a>
+          <a class="nav-link" href="#contact" data-i18n="nav.contact">Kontak</a>
+          <button class="lang-toggle" id="langToggle" type="button" aria-label="Toggle language">
+            <span class="flag" id="flagIcon">🇮🇩</span>
+            <span id="langLabel">ID</span>
+          </button>
+        </nav>
+      </header>
+
+      <section class="hero" id="top">
+        <div class="hero-text">
+          <div class="hero-eyebrow" data-i18n="pro.eyebrow">Fullstack Developer — Backend Focus</div>
+          <h1 class="hero-name">Rian Rudianto</h1>
+          <p class="hero-bio" data-i18n="pro.heroBio">Fullstack Developer dengan pengalaman lebih dari 3 tahun, dengan fokus utama di backend. Terbiasa membangun API yang rapi, stabil, dan mudah dipelihara, serta mengutamakan kualitas dan clean code.</p>
+          <div class="pills" aria-label="Tech stack">
+            <span class="pill">ASP.NET Core API</span>
+            <span class="pill">Angular</span>
+            <span class="pill">PostgreSQL</span>
+            <span class="pill">MS SQL Server</span>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact" data-i18n="pro.ctaContact">Hubungi Saya</a>
+            <a class="btn" href="https://wa.me/6282197329908" target="_blank" rel="noopener noreferrer" data-i18n="pro.ctaWa">WhatsApp</a>
+            <a class="btn" href="https://github.com/rudianto0" target="_blank" rel="noopener noreferrer" data-i18n="pro.ctaGh">GitHub</a>
+          </div>
+        </div>
+        <img class="avatar" src="img/me.png" alt="Foto Rian Rudianto" />
+      </section>
+
+      <section class="grid" style="margin-top: 16px;">
+        <article class="card section" id="about">
+          <h2 class="h2" data-i18n="pro.summaryTitle">Ringkasan Profesional</h2>
+          <p class="p" data-i18n="pro.summaryText">Saya berpengalaman mengembangkan aplikasi pada domain multifinance, asset management, dan maintenance management system. Selain development, saya juga terbiasa dengan deployment dan operasional aplikasi di lingkungan Windows Server, termasuk IIS.</p>
+        </article>
+
+        <article class="card section" id="skills">
+          <h2 class="h2" data-i18n="pro.skillsTitle">Kemampuan</h2>
+          <div class="two-col">
+            <div class="card card-inner">
+              <h3 class="h3" data-i18n="pro.skillsTechTitle">Technical Skills</h3>
+              <ul class="list">
+                <li data-i18n="pro.skillsTech1">Backend: ASP.NET Core Web API (C#)</li>
+                <li data-i18n="pro.skillsTech2">Frontend: Angular</li>
+                <li data-i18n="pro.skillsTech3">Database: PostgreSQL, Microsoft SQL Server</li>
+                <li data-i18n="pro.skillsTech4">Deployment/Infra: IIS, Windows Server</li>
+                <li data-i18n="pro.skillsTech5">Tools: Git</li>
+              </ul>
+              <p class="small" style="margin-top: 10px;" data-i18n="pro.skillsNote">Catatan: fokus utama saya ada di backend, namun tetap nyaman menangani kebutuhan fullstack ketika diperlukan.</p>
+            </div>
+            <div class="card card-inner">
+              <h3 class="h3" data-i18n="pro.strengthsTitle">Strengths Kerja</h3>
+              <ul class="list">
+                <li data-i18n="pro.strength1">Problem solving & system design</li>
+                <li data-i18n="pro.strength2">Clean code & maintainability</li>
+                <li data-i18n="pro.strength3">Terstruktur dalam menerjemahkan kebutuhan menjadi solusi teknis</li>
+                <li data-i18n="pro.strength4">Ownership sampai fitur stabil di production</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="card section" id="experience">
+          <h2 class="h2" data-i18n="pro.expTitle">Pengalaman Kerja</h2>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-title" data-i18n="pro.expRole">Fullstack Developer (Backend-leaning)</div>
+              <div class="timeline-meta" data-i18n="pro.expMeta">3+ tahun pengalaman • Aplikasi enterprise</div>
+              <ul class="list">
+                <li data-i18n="pro.exp1">Membangun dan memelihara backend service berbasis ASP.NET Core Web API.</li>
+                <li data-i18n="pro.exp2">Mengembangkan fitur fullstack saat dibutuhkan, termasuk Angular untuk sisi frontend.</li>
+                <li data-i18n="pro.exp3">Mengelola integrasi database pada PostgreSQL dan Microsoft SQL Server.</li>
+                <li data-i18n="pro.exp4">Berpengalaman melakukan deployment dan troubleshooting aplikasi pada IIS/Windows Server.</li>
+                <li data-i18n="pro.exp5">Terbiasa mengerjakan sistem dengan kebutuhan bisnis yang kompleks (multifinance, asset management, maintenance management system).</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="card section" id="projects">
+          <h2 class="h2" data-i18n="pro.projectsTitle">Project Terpilih</h2>
+          <div class="two-col">
+            <div class="card card-inner">
+              <h3 class="h3" data-i18n="pro.proj1Title">Sistem Multifinance (Enterprise)</h3>
+              <p class="p" data-i18n="pro.proj1Desc">Berpengalaman menangani pengembangan fitur dan perbaikan sistem dengan alur bisnis yang kompleks, serta memastikan API stabil untuk kebutuhan aplikasi.</p>
+              <div class="tags">
+                <span class="pill">ASP.NET Core API</span>
+                <span class="pill">PostgreSQL</span>
+                <span class="pill">MS SQL Server</span>
+              </div>
+            </div>
+            <div class="card card-inner">
+              <h3 class="h3" data-i18n="pro.proj2Title">Asset & Maintenance Management System</h3>
+              <p class="p" data-i18n="pro.proj2Desc">Mengembangkan dan memelihara modul-modul aplikasi untuk pengelolaan asset dan maintenance, termasuk integrasi data dan kebutuhan operasional.</p>
+              <div class="tags">
+                <span class="pill">Angular</span>
+                <span class="pill">IIS</span>
+                <span class="pill">Windows Server</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card section" id="growth">
+          <h2 class="h2" data-i18n="pro.growthTitle">Minat Pengembangan</h2>
+          <ul class="list">
+            <li data-i18n="pro.growth1">IT Management (pengembangan karir jangka panjang)</li>
+            <li data-i18n="pro.growth2">System design & architecture</li>
+            <li data-i18n="pro.growth3">Best practices & kualitas kode</li>
+          </ul>
+        </article>
+
+        <article class="card section contact" id="contact">
+          <h2 class="h2" data-i18n="pro.contactTitle">Kontak & Sosial</h2>
+          <div class="contact-grid">
+            <a href="mailto:rian.rudianto@outlook.com" data-i18n="pro.contactEmail">✉️ Email — rian.rudianto@outlook.com</a>
+            <a href="https://wa.me/6282197329908" target="_blank" rel="noopener noreferrer" data-i18n="pro.contactWa">📱 WhatsApp — +62 821-9732-9908</a>
+            <a href="https://linkedin.com/in/rian-rudianto" target="_blank" rel="noopener noreferrer" data-i18n="pro.contactLi">💼 LinkedIn — rian-rudianto</a>
+            <a href="https://github.com/rudianto0" target="_blank" rel="noopener noreferrer" data-i18n="pro.contactGh">🐙 GitHub — rudianto0</a>
+          </div>
+        </article>
+      </section>
+
+      <footer class="footer" data-i18n="pro.footer">© 2026 Rian Rudianto · RudiTech</footer>
+    </div>
+  </main>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>
