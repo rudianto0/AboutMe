@@ -82,12 +82,17 @@
 /* Sections */
 .section {
   grid-column: span 12;
+  min-width: 0;
 }
 
 .two-col {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 16px;
+}
+
+.two-col > * {
+  min-width: 0;
 }
 
 .card-inner {
@@ -141,6 +146,8 @@
   border: 1px solid var(--border);
   background: var(--surface-2);
   font-weight: 500;
+  min-width: 0;
+  overflow-wrap: anywhere;
   transition: background 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
 }
 
@@ -157,15 +164,30 @@
     grid-template-columns: 1fr;
     justify-items: center;
     text-align: center;
-    padding: 26px 20px;
+    padding: 24px 16px;
   }
 
   .hero-text {
     align-items: center;
   }
 
+  .hero-bio {
+    max-width: 100%;
+  }
+
+  .avatar {
+    width: 140px;
+    height: 140px;
+  }
+
   .hero-actions {
     justify-content: center;
+    width: 100%;
+  }
+
+  .hero-actions .btn {
+    flex: 1 1 auto;
+    min-width: 120px;
   }
 
   .two-col {
@@ -174,5 +196,19 @@
 
   .contact-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 400px) {
+  .hero-name {
+    font-size: 1.85rem;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .card-inner {
+    padding: 15px;
   }
 }
