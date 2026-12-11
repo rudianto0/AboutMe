@@ -24,7 +24,7 @@
       // Sections
       'pro.summaryTitle': 'Ringkasan Profesional',
       'pro.summaryText':
-        'Saya berpengalaman mengembangkan aplikasi pada domain multifinance, asset management, dan maintenance management system. Selain development, saya juga terbiasa dengan deployment dan operasional aplikasi di lingkungan Windows Server, termasuk IIS.',
+        'Saya berpengalaman mengembangkan aplikasi pada domain multifinance, asset management, dan maintenance management system. Selain development, saya juga terbiasa dengan deployment dan operasional aplikasi di lingkungan Windows Server, termasuk IIS. Saat ini saya sedang mendalami AI & Data Science sebagai fokus pengembangan karir jangka panjang.',
       'pro.skillsTitle': 'Kemampuan',
       'pro.skillsTechTitle': 'Technical Skills',
       'pro.skillsTech1': 'Backend: ASP.NET Core Web API (C#)',
@@ -56,7 +56,7 @@
       'pro.proj2Desc':
         'Mengembangkan dan memelihara modul-modul aplikasi untuk pengelolaan asset dan maintenance, termasuk integrasi data dan kebutuhan operasional.',
       'pro.growthTitle': 'Minat Pengembangan',
-      'pro.growth1': 'IT Management (pengembangan karir jangka panjang)',
+      'pro.growth1': 'AI & Data Science (fokus pengembangan karir jangka panjang)',
       'pro.growth2': 'System design & architecture',
       'pro.growth3': 'Best practices & kualitas kode',
       'pro.contactTitle': 'Kontak & Sosial',
@@ -86,7 +86,7 @@
       // Sections
       'pro.summaryTitle': 'Professional Summary',
       'pro.summaryText':
-        'I have experience building applications in the multifinance, asset management, and maintenance management system domains. Beyond development, I am comfortable with deploying and operating applications on Windows Server environments, including IIS.',
+        'I have experience building applications in the multifinance, asset management, and maintenance management system domains. Beyond development, I am comfortable with deploying and operating applications on Windows Server environments, including IIS. I am currently deepening my expertise in AI & Data Science as a long-term career focus.',
       'pro.skillsTitle': 'Skills',
       'pro.skillsTechTitle': 'Technical Skills',
       'pro.skillsTech1': 'Backend: ASP.NET Core Web API (C#)',
@@ -118,11 +118,11 @@
       'pro.proj2Desc':
         'Developed and maintained modules for asset and maintenance management, including data integration and operational requirements.',
       'pro.growthTitle': 'Growth Interests',
-      'pro.growth1': 'IT Management (long-term career growth)',
+      'pro.growth1': 'AI & Data Science (long-term career focus)',
       'pro.growth2': 'System design & architecture',
       'pro.growth3': 'Best practices & code quality',
       'pro.contactTitle': 'Contact & Social',
-      'pro.contactEmail': '✉️ Email — rian.rudianto@outlook.com',
+      'pro.contactEmail': '✉️ Email — rianrudianto44@gmail.com',
       'pro.contactWa': '📱 WhatsApp — +62 821-9732-9908',
       'pro.contactLi': '💼 LinkedIn — rian-rudianto',
       'pro.contactGh': '🐙 GitHub — rudianto0',
